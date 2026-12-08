@@ -1,5 +1,5 @@
 /* شبكة أولاً: الملفات الطازجة عند الاتصال، ونسخة محفوظة للفتح بدون إنترنت */
-var CACHE = 'aiedu-shell-v2';
+var CACHE = 'aiedu-shell-v3';
 var SHELL = ['./', 'index.html', '99-slides_pub.js', '98-app.js', '57-home.jpg',
   '89-Tajawal-Regular.ttf', '90-Tajawal-Bold.ttf', '91-Tajawal-ExtraBold.ttf'];
 
